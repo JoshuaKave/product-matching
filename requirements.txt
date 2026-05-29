@@ -1,0 +1,10 @@
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.4
+rapidfuzz>=3.6
+pydantic>=2.6
+openai>=1.40
+tenacity>=8.2
+tqdm>=4.66
+python-dotenv>=1.0
+
